@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"POT-Creation-Date: 2026-11-09 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -119,7 +119,11 @@ msgid ""
 "{link_end}, {link_log}logs{link_end})."
 msgstr ""
 
-#: Module.php:402
+#: Module.php:306
+msgid "EDTF"
+msgstr ""
+
+#: Module.php:408
 msgid "DataTypeEdtf - invalid {type} value for ID {resource_id} - {value}"
 msgstr ""
 
@@ -234,10 +238,6 @@ msgid ""
 "Date from which the Gregorian calendar is used (ISO 8601 format). Dates "
 "before this are considered pre-reform. Default: 1582-10-15 (papal reform). "
 "Some countries adopted it later: England 1752-09-14, Russia 1918-02-14."
-msgstr ""
-
-#: Module.php:306
-msgid "EDTF"
 msgstr ""
 
 #: src/Form/Element/ConvertToEdtf.php:23
@@ -636,11 +636,11 @@ msgid "Plot type"
 msgstr ""
 
 #: src/DataType/Edtf.php:25
-msgid "EDTF Date/Time"
+msgid "Extended Date/Time"
 msgstr ""
 
 #: src/DataType/AbstractDataType.php:15
-msgid "Edtf"
+msgid "Numeric"
 msgstr ""
 
 #: src/FacetedBrowse/FacetType/DateInInterval.php:24

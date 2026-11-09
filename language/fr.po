@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
-"PO-Revision-Date: 2026-10-05 00:00+0000\n"
+"POT-Creation-Date: 2026-11-09 00:00+0000\n"
+"PO-Revision-Date: 2026-11-09 00:00+0000\n"
 "Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -144,7 +144,11 @@ msgstr ""
 "Migration en arrière-plan des données héritées de type « EdtfDataType » "
 "(tâche {link_job}#{job_id}{link_end}, journaux {link_log}logs{link_end})."
 
-#: Module.php:402
+#: Module.php:306
+msgid "EDTF"
+msgstr "EDTF"
+
+#: Module.php:408
 msgid "DataTypeEdtf - invalid {type} value for ID {resource_id} - {value}"
 msgstr ""
 "DataTypeEdtf - valeur {type} incorrecte pour l’id {resource_id} - {value}"
@@ -156,8 +160,8 @@ msgstr ""
 
 #: src/Job/MigrateFromLegacy.php:39
 msgid ""
-"DataTypeEdtf migration: {count} value(s) updated from \"edtf:date\" to \"edtf"
-"\"."
+"DataTypeEdtf migration: {count} value(s) updated from \"edtf:date\" to "
+"\"edtf\"."
 msgstr ""
 "Migration DataTypeEdtf : {count} valeur(s) mise(s) à jour de « edtf:date » "
 "vers « edtf »."
@@ -168,7 +172,7 @@ msgstr ""
 "Migration DataTypeEdtf : {count} ligne(s) mise(s) à jour dans {table}."
 "{column}."
 
-#: src/Job/MigrateFromLegacy.php:97
+#: src/Job/MigrateFromLegacy.php:99
 msgid ""
 "DataTypeEdtf migration: failed to parse value \"{value}\" (resource "
 "{resource_id}): {message}"
@@ -176,16 +180,16 @@ msgstr ""
 "Migration DataTypeEdtf : échec de l’analyse de la valeur « {value} » "
 "(ressource {resource_id}) : {message}"
 
-#: src/Job/MigrateFromLegacy.php:129
+#: src/Job/MigrateFromLegacy.php:131
 msgid "DataTypeEdtf migration: {count} row(s) processed."
 msgstr "Migration DataTypeEdtf : {count} ligne(s) traitée(s)."
 
-#: src/Job/MigrateFromLegacy.php:135
+#: src/Job/MigrateFromLegacy.php:137
 msgid "DataTypeEdtf migration: interrupted; run the job again to finish."
 msgstr ""
 "Migration DataTypeEdtf : interrompue ; relancez la tâche pour la terminer."
 
-#: src/Job/MigrateFromLegacy.php:145
+#: src/Job/MigrateFromLegacy.php:146
 msgid ""
 "DataTypeEdtf migration complete: {count} row(s) migrated, {count_failed} "
 "failure(s). The legacy module \"EdtfDataType\" has been uninstalled."
@@ -283,10 +287,6 @@ msgstr ""
 "8601). Les dates antérieures sont considérées comme pré-réforme. Par "
 "défaut : 1582-10-15 (réforme papale). Certains pays l’ont adopté plus tard : "
 "Angleterre 1752-09-14, Russie 1918-02-14."
-
-#: Module.php:306
-msgid "EDTF"
-msgstr "EDTF"
 
 #: src/Form/Element/ConvertToEdtf.php:23
 msgid "Convert to EDTF"
@@ -686,12 +686,12 @@ msgid "Plot type"
 msgstr "Type de zone"
 
 #: src/DataType/Edtf.php:25
-msgid "EDTF Date/Time"
-msgstr "EDTF Date/Heure"
+msgid "Extended Date/Time"
+msgstr "Date/heure étendue"
 
 #: src/DataType/AbstractDataType.php:15
-msgid "Edtf"
-msgstr "Edtf"
+msgid "Numeric"
+msgstr "Numérique"
 
 #: src/FacetedBrowse/FacetType/DateInInterval.php:24
 msgid "Date in interval"
@@ -1111,6 +1111,12 @@ msgstr "incertain et approximatif"
 #: config/module.config.php:200
 msgid "Extended Date Time Format"
 msgstr "Format étendu de la date et de l’heure"
+
+#~ msgid "EDTF Date/Time"
+#~ msgstr "EDTF Date/Heure"
+
+#~ msgid "Edtf"
+#~ msgstr "Edtf"
 
 #~ msgid "_mode"
 #~ msgstr "_mode"
