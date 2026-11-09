@@ -12,7 +12,7 @@ abstract class AbstractDataType implements DataTypeWithOptionsInterface, DataTyp
 {
     public function getOptgroupLabel()
     {
-        return 'Edtf'; // @translate
+        return 'Numeric'; // @translate
     }
 
     public function prepareForm(PhpRenderer $view): void

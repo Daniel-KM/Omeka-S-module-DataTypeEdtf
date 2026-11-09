@@ -22,7 +22,7 @@ class Edtf extends AbstractDataType implements ValueAnnotatingInterface
 
     public function getLabel()
     {
-        return 'EDTF Date/Time'; // @translate
+        return 'Extended Date/Time'; // @translate
     }
 
     public function prepareForm(PhpRenderer $view): void
