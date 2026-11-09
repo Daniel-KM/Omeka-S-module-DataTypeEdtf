@@ -5,6 +5,9 @@ Data Type Extended Date Time (module for Omeka S)
 for the [Extended Date/Time Format] (EDTF, ISO 8601-2:2019), allowing to
 describe dates and times with precision, uncertainty, and approximation.
 
+It uses the [proleptic Gregorian calendar], with a year 0 and leap years, so all
+dates before the 4th October 1582 (or later in many countries) are rewritten.
+
 ![dialog-assist](data/images/edtf-assistant-en.png)
 
 
@@ -505,6 +508,7 @@ for the [Musee de Bretagne], currently under a proprietary software (application
 [Omeka S]: https://omeka.org/s
 [installing a module]: https://omeka.org/s/docs/user-manual/modules/#installing-modules
 [Extended Date/Time Format]: https://www.loc.gov/standards/datetime/
+[proleptic Gregorian calendar]: https://en.wikipedia.org/wiki/Proleptic_Gregorian_calendar
 [Library of Congress EDTF page]: https://www.loc.gov/standards/datetime/
 [whole iso standard]: https://www.iso.org/obp/ui/#iso:std:iso:8601:-1:ed-1:v1:en
 [Joconde, Portail des collections des musées de France]: https://www.culture.gouv.fr/content/download/197593/file/methode.pdf

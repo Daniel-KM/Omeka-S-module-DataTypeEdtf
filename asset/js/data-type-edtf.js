@@ -615,8 +615,8 @@ var DataTypeEdtf = (function($) {
             +             '<div class="warning">'
             +               translate('The extended format uses the proleptic Gregorian calendar with astronomical year numbering (year 0 = 1 BCE). Historical dates before the Gregorian reform of 1582 (or later in some countries) are usually recorded in the Julian calendar in sources and must be converted before entry. For instance:')
             +              '<ul>'
-            +                '<li>' + translate('the Battle of Lepanto (7 October 1571 Julian) must be entered as 1571-10-17;') + '</li>'
             +                '<li>' + translate('the Battle of Marathon (12 September 490 BCE Julian) as -0489-09-07.') + '</li>'
+            +                '<li>' + translate('the Battle of Lepanto (7 October 1571 Julian) must be entered as 1571-10-17;') + '</li>'
             +              '</ul>'
             +             '</div>'
             +           '</div>'
