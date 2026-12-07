@@ -26,7 +26,7 @@ msgstr "Pré-requis absent. Impossible de mettre à jour."
 msgid "The indexes on database table were updated for faster lookups."
 msgstr ""
 "Les index de la table de la base de données ont été mis à jour afin "
-"d'accélérer les recherches."
+"d’accélérer les recherches."
 
 #: view/common/data-type-edtf-advanced-search.phtml:47
 msgid "Date comes on or after"
@@ -53,7 +53,7 @@ msgstr "Voir toutes les valeurs possibles."
 
 #: view/data-type-edtf/config-form.phtml:17
 msgid "Legacy \"EdtfDataType\" module detected."
-msgstr "Détection d'un module « EdtfDataType » obsolète."
+msgstr "Détection d’un module « EdtfDataType » obsolète."
 
 #: view/data-type-edtf/config-form.phtml:21
 #, php-format
@@ -65,18 +65,18 @@ msgid ""
 "data type ids. It is strongly recommended to run the migration as soon as "
 "possible to consolidate the data and remove the legacy module."
 msgstr ""
-"L'ancein module « EdtfDataType » est toujours installé parallèlement à "
+"L’ancein module « EdtfDataType » est toujours installé parallèlement à "
 "« DataTypeEdtf » et contient %d valeurs indexées. Les deux modules peuvent "
 "coexister temporairement, mais les utilisateurs verront deux types de "
 "données EDTF dans les modèles de ressources et les nouveaux éléments "
 "risquent d’être répartis entre l’ancien identifiant de type de données "
 "« edtf:date » et le nouvel identifiant « edtf ». Il est vivement recommandé "
 "d’effectuer la migration dès que possible afin de consolider les données et "
-"de supprimer l'ancien module."
+"de supprimer l’ancien module."
 
 #: view/data-type-edtf/config-form.phtml:29
 msgid "Migration from legacy \"EdtfDataType\" module"
-msgstr "Migration depuis l'ancien module « EdtfDataType »"
+msgstr "Migration depuis l’ancien module « EdtfDataType »"
 
 #: view/data-type-edtf/config-form.phtml:31
 msgid ""
@@ -85,8 +85,8 @@ msgid ""
 "consumers must be aware of:"
 msgstr ""
 "La migration conserve intactes toutes les chaînes EDTF stockées dans la "
-"colonne « value » d'Omeka (aucun élément n'est modifié). Trois changements "
-"doivent être pris en compte par les utilisateurs de l'API ou de SPARQL :"
+"colonne « value » d’Omeka (aucun élément n’est modifié). Trois changements "
+"doivent être pris en compte par les utilisateurs de l’API ou de SPARQL :"
 
 #: view/data-type-edtf/config-form.phtml:34
 msgid ""
@@ -103,7 +103,7 @@ msgid ""
 msgstr ""
 "le @type JSON-LD renvoyé par le type de données : il a été mis à jour, "
 "passant de « xsd:string » à des types XSD précis (xsd:date, xsd:gYear, "
-"xsd:gYearMonth, xsd:dateTime) pour les dates simples, et à l'URI EDTF de la "
+"xsd:gYearMonth, xsd:dateTime) pour les dates simples, et à l’URI EDTF de la "
 "Bibliothèque du Congrès pour les formats avancés ;"
 
 #: view/data-type-edtf/config-form.phtml:36
@@ -121,7 +121,7 @@ msgid ""
 "only EDTF data type provider. Progress can be monitored on the Jobs page."
 msgstr ""
 "En cliquant sur le bouton ci-dessous, vous lancez une tâche en arrière-plan "
-"qui migre la table d'index, désinstalle l'ancien module et ne laisse que "
+"qui migre la table d’index, désinstalle l’ancien module et ne laisse que "
 "DataTypeEdtf comme seul fournisseur de types de données EDTF. Vous pouvez en "
 "suivre la progression sur la page des Tâches."
 
@@ -133,7 +133,7 @@ msgstr "Migrer les anciennes données"
 msgid ""
 "The legacy module \"EdtfDataType\" is not installed; nothing to migrate."
 msgstr ""
-"L'ancien module « EdtfDataType » n'est pas installé ; il n'y a donc rien à "
+"L’ancien module « EdtfDataType » n’est pas installé ; il n’y a donc rien à "
 "migrer."
 
 #: Module.php:137
@@ -815,7 +815,7 @@ msgid ""
 "indefinitely (..)"
 msgstr ""
 "Coché : le côté vide signifie inconnu. Décoché : il signifie ouvert, "
-"s'étendant indéfiniment (..)"
+"s’étendant indéfiniment (..)"
 
 #: config/module.config.php:122
 msgid "Copy"
