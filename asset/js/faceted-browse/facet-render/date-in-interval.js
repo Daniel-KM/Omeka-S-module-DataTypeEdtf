@@ -3,7 +3,7 @@ FacetedBrowse.registerFacetApplyStateHandler('edtf_in_interval', function(facet,
     thisFacet.find(`select.date-in-interval-value`).val(facetState);
 });
 
-$(document).ready(function() {
+$(function() {
 
 const container = $('#container');
 

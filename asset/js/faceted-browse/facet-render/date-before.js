@@ -3,7 +3,7 @@ FacetedBrowse.registerFacetApplyStateHandler('edtf_before', function(facet, face
     thisFacet.find(`select.date-before-value`).val(facetState);
 });
 
-$(document).ready(function() {
+$(function() {
 
 const container = $('#container');
 

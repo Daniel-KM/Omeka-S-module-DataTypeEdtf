@@ -15,7 +15,7 @@ FacetedBrowse.registerFacetSetHandler('edtf_in_interval', function() {
     }
 });
 
-$(document).ready(function() {
+$(function() {
 
 // Clear show all during certain interactions.
 $(document).on('change', '#date-in-interval-property-id', function(e) {

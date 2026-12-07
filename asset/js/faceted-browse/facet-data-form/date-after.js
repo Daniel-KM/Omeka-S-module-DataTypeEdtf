@@ -15,7 +15,7 @@ FacetedBrowse.registerFacetSetHandler('edtf_after', function() {
     }
 });
 
-$(document).ready(function() {
+$(function() {
 
 // Clear show all during certain interactions.
 $(document).on('change', '#date-after-property-id', function(e) {

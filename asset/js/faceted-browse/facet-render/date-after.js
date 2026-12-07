@@ -3,7 +3,7 @@ FacetedBrowse.registerFacetApplyStateHandler('edtf_after', function(facet, facet
     thisFacet.find(`select.date-after-value`).val(facetState);
 });
 
-$(document).ready(function() {
+$(function() {
 
 const container = $('#container');
 

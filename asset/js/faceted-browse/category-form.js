@@ -1,4 +1,4 @@
-$(document).ready(function() {
+$(function() {
 
 /**
  * Add all available EDTF values to the FacetedBrowse form.

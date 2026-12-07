@@ -679,7 +679,7 @@ var DataTypeEdtf = (function($) {
 
         // Focus the first year field on open.
         setTimeout(function() {
-            $popup.find('.edtf-assistant-year').eq(0).trigger('focus').select();
+            $popup.find('.edtf-assistant-year').eq(0).trigger('focus').trigger('select');
         }, 0);
 
         // Toggle global pre-reform warning: visible when any Gregorian part is
