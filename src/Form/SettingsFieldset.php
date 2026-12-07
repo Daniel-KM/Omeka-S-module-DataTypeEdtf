@@ -77,6 +77,23 @@ class SettingsFieldset extends Fieldset
                     'placeholder' => '1582-10-15',
                 ],
             ])
+            ->add([
+                'name' => 'datatypeedtf_convert_properties',
+                'type' => CommonElement\OptionalPropertySelect::class,
+                'options' => [
+                    'element_group' => 'edtf',
+                    'label' => 'Properties to convert to EDTF on save', // @translate
+                    'info' => 'When a resource is created or updated, for example during an import, the text values of these properties are converted to EDTF when they are valid dates. Other values are kept as text.', // @translate
+                    'empty_option' => '',
+                    'term_as_value' => true,
+                ],
+                'attributes' => [
+                    'id' => 'datatypeedtf_convert_properties',
+                    'class' => 'chosen-select',
+                    'multiple' => true,
+                    'data-placeholder' => 'Select properties…', // @translate
+                ],
+            ])
         ;
     }
 }

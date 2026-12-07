@@ -230,6 +230,7 @@ return [
             'datatypeedtf_calendar_mode' => 'gregorian',
             'datatypeedtf_show_calendar' => false,
             'datatypeedtf_reform_date' => '1582-10-15',
+            'datatypeedtf_convert_properties' => [],
         ],
         'site_settings' => [
             'datatypeedtf_humanizer' => '',

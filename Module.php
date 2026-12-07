@@ -357,6 +357,7 @@ class Module extends AbstractModule
         $data = $event->getParam('request')->getContent();
         if (!$this->convertToEdtfDataIsValid($data)) {
             // This is not a convert-to-edtf request.
+            $this->convertConfiguredPropertiesToEdtf($entity, $resource);
             return;
         }
 
@@ -382,9 +383,42 @@ class Module extends AbstractModule
     }
 
     /**
+     * Convert the literal values of the configured properties to EDTF on save.
+     *
+     * The values that are not valid EDTF dates are kept as text.
+     */
+    protected function convertConfiguredPropertiesToEdtf(
+        \Omeka\Entity\Resource $entity,
+        string $resource
+    ): void {
+        $services = $this->getServiceLocator();
+        $terms = $services->get('Omeka\Settings')->get('datatypeedtf_convert_properties') ?: [];
+        if (!$terms) {
+            return;
+        }
+
+        $propertyIds = $services->get('Common\EasyMeta')->propertyIds($terms);
+        if (!$propertyIds) {
+            return;
+        }
+
+        $properties = $services->get('Omeka\EntityManager')
+            ->createQuery('SELECT p FROM Omeka\Entity\Property p WHERE p.id IN (:ids)')
+            ->setParameter('ids', array_values($propertyIds))
+            ->getResult();
+
+        $dataType = $services->get('Omeka\DataTypeManager')->get('edtf');
+        $adapter = $services->get('Omeka\ApiAdapterManager')->get($resource);
+        foreach ($properties as $property) {
+            $this->convertValuesToEdtf($entity, $property, 'edtf', $dataType, $adapter, null);
+        }
+    }
+
+    /**
      * Convert literal values of the given property on a resource to EDTF.
      *
-     * Also traverses value annotations nested inside each value.
+     * Also traverses value annotations nested inside each value. Invalid values
+     * are logged only when a logger is passed.
      */
     protected function convertValuesToEdtf(
         \Omeka\Entity\Resource $entity,
@@ -403,7 +437,7 @@ class Module extends AbstractModule
             if ($dataType->isValid($valueObject)) {
                 $value->setType($type);
                 $dataType->hydrate($valueObject, $value, $adapter);
-            } else {
+            } elseif ($logger) {
                 $logger->notice(
                     'DataTypeEdtf - invalid {type} value for ID {resource_id} - {value}', // @translate
                     ['type' => $type, 'resource_id' => $entity->getId(), 'value' => $value->getValue()]
